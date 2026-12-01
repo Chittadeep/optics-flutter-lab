@@ -1,0 +1,227 @@
+{
+  "lookups": [
+    {
+      "widget": "W1 key only",
+      "locator": "Continue",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Button",
+        "resource-id": "null",
+        "content-desc": "Continue"
+      }
+    },
+    {
+      "widget": "W1 key only",
+      "locator": "key_only_button",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'key_only_button' is not on the screen."
+    },
+    {
+      "widget": "W1 key only",
+      "locator": "id:key_only_button",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'id:key_only_button' is not on the screen."
+    },
+    {
+      "widget": "W1 key only",
+      "locator": "//*[@content-desc='Continue']",
+      "found": true,
+      "strategy": "XPathStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Button",
+        "resource-id": "null",
+        "content-desc": "Continue"
+      }
+    },
+    {
+      "widget": "W2 semantics id",
+      "locator": "Pay now",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Button",
+        "resource-id": "null",
+        "content-desc": "Pay now"
+      }
+    },
+    {
+      "widget": "W2 semantics id",
+      "locator": "sem_id_button",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumPageSource",
+      "node": {
+        "class": "android.view.View",
+        "resource-id": "sem_id_button",
+        "content-desc": "null"
+      }
+    },
+    {
+      "widget": "W2 semantics id",
+      "locator": "id:sem_id_button",
+      "found": true,
+      "strategy": "XPathStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.view.View",
+        "resource-id": "sem_id_button",
+        "content-desc": "null"
+      }
+    },
+    {
+      "widget": "W3 merged label",
+      "locator": "Sign in",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'Sign in' is not on the screen."
+    },
+    {
+      "widget": "W3 merged label",
+      "locator": "Tap to continue",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'Tap to continue' is not on the screen."
+    },
+    {
+      "widget": "W3 merged label",
+      "locator": "Sign in Tap to continue",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'Sign in Tap to continue' is not on the screen."
+    },
+    {
+      "widget": "W4 text field",
+      "locator": "Email address",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'Email address' is not on the screen."
+    },
+    {
+      "widget": "W4 text field",
+      "locator": "you@example.com",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'you@example.com' is not on the screen."
+    },
+    {
+      "widget": "W4 text field",
+      "locator": "email_field",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'email_field' is not on the screen."
+    },
+    {
+      "widget": "W4 text field",
+      "locator": "android.widget.EditText",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.EditText",
+        "resource-id": "null",
+        "content-desc": "null"
+      }
+    },
+    {
+      "widget": "W5 gesture area",
+      "locator": "Tap area",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.view.View",
+        "resource-id": "null",
+        "content-desc": "Tap area"
+      }
+    },
+    {
+      "widget": "W6 tooltip",
+      "locator": "Settings",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Button",
+        "resource-id": "null",
+        "content-desc": "Settings"
+      }
+    },
+    {
+      "widget": "W7 switch",
+      "locator": "Notifications",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Switch",
+        "resource-id": "null",
+        "content-desc": "Notifications"
+      }
+    },
+    {
+      "widget": "W7 switch",
+      "locator": "android.widget.Switch",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Switch",
+        "resource-id": "null",
+        "content-desc": "Notifications"
+      }
+    },
+    {
+      "widget": "W8 lazy list",
+      "locator": "Item 3",
+      "found": true,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumFindElement",
+      "node": {
+        "class": "android.widget.Button",
+        "resource-id": "null",
+        "content-desc": "Item 3"
+      }
+    },
+    {
+      "widget": "W8 lazy list",
+      "locator": "Item 40",
+      "found": false,
+      "error": "ElementNotFound: E0201: 'Item 40' is not on the screen."
+    }
+  ],
+  "presses": [
+    {
+      "locator": "Continue",
+      "expected": "Pressed: Continue",
+      "shown": "Pressed: Continue",
+      "ok": true
+    },
+    {
+      "locator": "id:sem_id_button",
+      "expected": "Pressed: Pay now",
+      "shown": "Pressed: Pay now",
+      "ok": true
+    },
+    {
+      "locator": "Sign in",
+      "expected": "Pressed: Sign in",
+      "error": "E0201: 'Sign in' is not on the screen."
+    },
+    {
+      "locator": "Tap area",
+      "expected": "Pressed: Tap area",
+      "shown": "Pressed: Tap area",
+      "ok": true
+    },
+    {
+      "locator": "Settings",
+      "expected": "Pressed: Settings",
+      "shown": "Pressed: Settings",
+      "ok": true
+    },
+    {
+      "locator": "Item 3",
+      "expected": "Pressed: Item 3",
+      "shown": "Pressed: Item 3",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Built APKs, Optics output and local tool installs stay out of the repo.
+builds/
+results/*_output/
+results/**/*_output/
+*.log
+.venv*/
+appium3/
+optics-framework/
+optics-pr979/
+.DS_Store

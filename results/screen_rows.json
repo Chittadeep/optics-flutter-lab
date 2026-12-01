@@ -1,0 +1,285 @@
+[
+  {
+    "i": 0,
+    "label": "Flutter Lab",
+    "cls": "android.view.View",
+    "bounds": [
+      42,
+      169,
+      317,
+      242
+    ],
+    "act": [],
+    "loc": "//android.view.View[@content-desc=\"Flutter Lab\"]"
+  },
+  {
+    "i": 1,
+    "label": "Settings",
+    "cls": "android.widget.Button",
+    "bounds": [
+      954,
+      143,
+      1080,
+      269
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Settings\"]"
+  },
+  {
+    "i": 2,
+    "label": "Pressed: Item 3",
+    "cls": "android.view.View",
+    "bounds": [
+      32,
+      311,
+      1049,
+      363
+    ],
+    "act": [],
+    "loc": "//android.view.View[@content-desc=\"Pressed: Item 3\"]"
+  },
+  {
+    "i": 3,
+    "label": "Continue",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      384,
+      1049,
+      510
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Continue\"]"
+  },
+  {
+    "i": 4,
+    "label": "Pay now",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      510,
+      1049,
+      636
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Pay now\"]"
+  },
+  {
+    "i": 5,
+    "label": "Sign in\\nTap to continue",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      636,
+      1049,
+      762
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Sign in\nTap to continue\"]"
+  },
+  {
+    "i": 6,
+    "label": "",
+    "cls": "android.widget.EditText",
+    "bounds": [
+      32,
+      762,
+      1049,
+      909
+    ],
+    "act": [
+      "tap",
+      "input"
+    ],
+    "loc": "//android.widget.EditText[@hint=\"Email address\"]"
+  },
+  {
+    "i": 7,
+    "label": "Tap area",
+    "cls": "android.view.View",
+    "bounds": [
+      32,
+      909,
+      1049,
+      1025
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.view.View[@content-desc=\"Tap area\"]"
+  },
+  {
+    "i": 8,
+    "label": "Notifications",
+    "cls": "android.widget.Switch",
+    "bounds": [
+      32,
+      1025,
+      1049,
+      1172
+    ],
+    "act": [
+      "tap",
+      "toggle"
+    ],
+    "loc": "//android.widget.Switch[@content-desc=\"Notifications\"]"
+  },
+  {
+    "i": 9,
+    "label": "",
+    "cls": "android.widget.ScrollView",
+    "bounds": [
+      32,
+      1172,
+      1049,
+      2369
+    ],
+    "act": [
+      "scroll"
+    ],
+    "loc": "//android.widget.ScrollView"
+  },
+  {
+    "i": 10,
+    "label": "Item 0",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1172,
+      1049,
+      1319
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 0\"]"
+  },
+  {
+    "i": 11,
+    "label": "Item 1",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1319,
+      1049,
+      1466
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 1\"]"
+  },
+  {
+    "i": 12,
+    "label": "Item 2",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1466,
+      1049,
+      1613
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 2\"]"
+  },
+  {
+    "i": 13,
+    "label": "Item 3",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1613,
+      1049,
+      1760
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 3\"]"
+  },
+  {
+    "i": 14,
+    "label": "Item 4",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1760,
+      1049,
+      1907
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 4\"]"
+  },
+  {
+    "i": 15,
+    "label": "Item 5",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      1907,
+      1049,
+      2054
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 5\"]"
+  },
+  {
+    "i": 16,
+    "label": "Item 6",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      2054,
+      1049,
+      2201
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 6\"]"
+  },
+  {
+    "i": 17,
+    "label": "Item 7",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      2201,
+      1049,
+      2348
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 7\"]"
+  },
+  {
+    "i": 18,
+    "label": "Item 8",
+    "cls": "android.widget.Button",
+    "bounds": [
+      32,
+      2348,
+      1049,
+      2369
+    ],
+    "act": [
+      "tap"
+    ],
+    "loc": "//android.widget.Button[@content-desc=\"Item 8\"]"
+  }
+]

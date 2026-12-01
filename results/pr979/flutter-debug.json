@@ -1,0 +1,335 @@
+{
+  "mode": "flutter-debug",
+  "apk": "server-debug.apk",
+  "appium": "http://127.0.0.1:4724",
+  "automationName": "FlutterIntegration",
+  "session": {
+    "ok": true,
+    "secs": 10.88,
+    "error": null
+  },
+  "rows": [
+    {
+      "kind": "lookup",
+      "target": "flutter:key=key_only_button",
+      "index": 0,
+      "found": true,
+      "secs": 0.41,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=merged_button",
+      "index": 0,
+      "found": true,
+      "secs": 0.23,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=email_field",
+      "index": 0,
+      "found": true,
+      "secs": 0.24,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=gesture_area",
+      "index": 0,
+      "found": true,
+      "secs": 0.23,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=notify_switch",
+      "index": 0,
+      "found": true,
+      "secs": 0.23,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:text=Continue",
+      "index": 0,
+      "found": true,
+      "secs": 0.24,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:text=Sign in",
+      "index": 0,
+      "found": true,
+      "secs": 0.23,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:text-containing=Tap to",
+      "index": 0,
+      "found": true,
+      "secs": 0.23,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:semantics=Pay now",
+      "index": 0,
+      "found": true,
+      "secs": 0.24,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:semantics=Settings",
+      "index": 0,
+      "found": false,
+      "secs": 5.03,
+      "error": "ElementNotFound: E0201: 'flutter:semantics=Settings' is not on the screen."
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:type=ElevatedButton",
+      "index": 2,
+      "found": true,
+      "secs": 0.01,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:type=SwitchListTile",
+      "index": 0,
+      "found": true,
+      "secs": 0.22,
+      "strategy": "FlutterStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "FlutterWidget",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=item_40",
+      "index": 0,
+      "found": false,
+      "secs": 5.02,
+      "error": "ElementNotFound: E0201: 'flutter:key=item_40' is not on the screen."
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:key=no_such_key",
+      "index": 0,
+      "found": false,
+      "secs": 5.02,
+      "error": "ElementNotFound: E0201: 'flutter:key=no_such_key' is not on the screen."
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:bogus=x",
+      "index": 0,
+      "found": false,
+      "secs": 0.0,
+      "error": "OpticsError: E0205: 'flutter:bogus=x' is not a Flutter locator."
+    },
+    {
+      "kind": "lookup",
+      "target": "Item 40",
+      "index": 0,
+      "found": true,
+      "secs": 1.27,
+      "strategy": "TextElementStrategy",
+      "source": "AppiumPageSource",
+      "value_type": "WebElement",
+      "error": null
+    },
+    {
+      "kind": "lookup",
+      "target": "id:sem_id_button",
+      "index": 0,
+      "found": true,
+      "secs": 0.18,
+      "strategy": "XPathStrategy",
+      "source": "AppiumFindElement",
+      "value_type": "WebElement",
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:key=key_only_button",
+      "index": 0,
+      "expected": "Pressed: Continue",
+      "shown": "Pressed: Continue",
+      "ok": true,
+      "secs": 1.44,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:key=merged_button",
+      "index": 0,
+      "expected": "Pressed: Sign in",
+      "shown": "Pressed: Sign in",
+      "ok": true,
+      "secs": 1.35,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:text=Tap to continue",
+      "index": 0,
+      "expected": "Pressed: Sign in",
+      "shown": "Pressed: Sign in",
+      "ok": true,
+      "secs": 1.38,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:semantics=Settings",
+      "index": 0,
+      "expected": "Pressed: Settings",
+      "shown": "Pressed: Sign in",
+      "ok": false,
+      "secs": 6.04,
+      "error": "FallbackExhausted: E0201: 'flutter:semantics=Settings' is not on the screen."
+    },
+    {
+      "kind": "press",
+      "target": "flutter:key=gesture_area",
+      "index": 0,
+      "expected": "Pressed: Tap area",
+      "shown": "Pressed: Tap area",
+      "ok": true,
+      "secs": 0.59,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:key=item_3",
+      "index": 0,
+      "expected": "Pressed: Item 3",
+      "shown": "Pressed: Item 3",
+      "ok": true,
+      "secs": 0.77,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:type=ElevatedButton",
+      "index": 1,
+      "expected": "Pressed: Pay now",
+      "shown": "Pressed: Pay now",
+      "ok": true,
+      "secs": 1.08,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "flutter:type=ElevatedButton",
+      "index": 2,
+      "expected": "Pressed: Sign in",
+      "shown": "Pressed: Sign in",
+      "ok": true,
+      "secs": 1.17,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": "Continue",
+      "index": 0,
+      "expected": "Pressed: Continue",
+      "shown": "Pressed: Continue",
+      "ok": true,
+      "secs": 0.91,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": [
+        "flutter:key=no_such_key",
+        "Pay now"
+      ],
+      "index": 0,
+      "expected": "Pressed: Pay now",
+      "shown": "Pressed: Pay now",
+      "ok": true,
+      "secs": 6.2,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": [
+        "flutter:key=key_only_button",
+        "Pay now"
+      ],
+      "index": 0,
+      "expected": "Pressed: Continue",
+      "shown": "Pressed: Continue",
+      "ok": true,
+      "secs": 1.17,
+      "error": null
+    },
+    {
+      "kind": "assert_presence",
+      "target": "flutter:key=key_only_button",
+      "timeout": "5",
+      "result": true,
+      "secs": 0.75,
+      "error": null
+    },
+    {
+      "kind": "assert_presence",
+      "target": "flutter:key=no_such_key",
+      "timeout": "5",
+      "result": null,
+      "secs": 5.22,
+      "error": "FallbackExhausted: E0201: 'flutter:key=no_such_key' is not on the screen."
+    },
+    {
+      "kind": "enter_text",
+      "target": "flutter:key=email_field",
+      "text": "ada@example.com",
+      "in_tree": true,
+      "secs": 1.0,
+      "error": null
+    },
+    {
+      "kind": "get_text",
+      "target": "flutter:key=status_text",
+      "value": null,
+      "secs": 0.81,
+      "error": "FallbackExhausted: X0201: 'flutter:key=status_text' is on the screen, but Get Text failed on it: The element has no text"
+    }
+  ]
+}

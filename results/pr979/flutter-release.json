@@ -1,0 +1,12 @@
+{
+  "mode": "flutter-release",
+  "apk": "server-release.apk",
+  "appium": "http://127.0.0.1:4724",
+  "automationName": "FlutterIntegration",
+  "session": {
+    "ok": false,
+    "secs": 217.14,
+    "error": "OpticsError: E0102: Appium could not start a session: Flutter server is not started. Please make sure the application under test is configured properly.Please refer https://github.com/AppiumTestDistribution/appium-flutter-integration-driver?tab=readme-o"
+  },
+  "rows": []
+}

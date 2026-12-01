@@ -1,0 +1,81 @@
+{
+  "mode": "native",
+  "apk": "plain-release.apk",
+  "appium": "http://127.0.0.1:4723",
+  "automationName": "UiAutomator2",
+  "session": {
+    "ok": true,
+    "secs": 5.62,
+    "error": null
+  },
+  "rows": [
+    {
+      "kind": "lookup",
+      "target": "flutter:key=key_only_button",
+      "index": 0,
+      "found": false,
+      "secs": 0.0,
+      "error": "ElementNotFound: E0201: Cannot find 'flutter:key=key_only_button': flutter: locators need an Appium session with automationName FlutterIntegration"
+    },
+    {
+      "kind": "lookup",
+      "target": "flutter:bogus=x",
+      "index": 0,
+      "found": false,
+      "secs": 0.0,
+      "error": "OpticsError: E0205: 'flutter:bogus=x' is not a Flutter locator."
+    },
+    {
+      "kind": "press",
+      "target": [
+        "flutter:key=key_only_button",
+        "Continue"
+      ],
+      "index": 0,
+      "expected": "Pressed: Continue",
+      "shown": "Pressed: Continue",
+      "ok": true,
+      "secs": 1.13,
+      "error": null
+    },
+    {
+      "kind": "press",
+      "target": [
+        "flutter:semantics=Settings",
+        "Settings"
+      ],
+      "index": 0,
+      "expected": "Pressed: Settings",
+      "shown": "Pressed: Settings",
+      "ok": true,
+      "secs": 1.06,
+      "error": null
+    },
+    {
+      "kind": "assert_presence",
+      "target": "flutter:key=key_only_button",
+      "timeout": "5",
+      "result": null,
+      "secs": 5.0,
+      "error": "FallbackExhausted: E0201: 'flutter:key=key_only_button' is not on the screen."
+    },
+    {
+      "kind": "assert_presence",
+      "target": [
+        "flutter:key=key_only_button",
+        "Continue"
+      ],
+      "timeout": "5",
+      "result": true,
+      "secs": 5.29,
+      "error": null
+    },
+    {
+      "kind": "get_text",
+      "target": "flutter:key=status_text",
+      "value": null,
+      "secs": 0.19,
+      "error": "FallbackExhausted: E0201: Cannot find 'flutter:key=status_text': flutter: locators need an Appium session with automationName FlutterIntegration"
+    }
+  ]
+}
